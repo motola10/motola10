@@ -52,5 +52,5 @@ Currently CTO at ITOMMEY Group, where I design and ship agentic AI systems hands
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tomyhidayat-blue?logo=linkedin)](https://www.linkedin.com/in/tomyhidayat-3a339456)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tomyhidayat-blue?logo=linkedin)](https://www.linkedin.com/in/tomy-hidayat-3a339456/)
 [![Email](https://img.shields.io/badge/Email-tommy.hidayat10%40gmail.com-red?logo=gmail)](mailto:tommy.hidayat10@gmail.com)
